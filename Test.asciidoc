@@ -1,0 +1,8 @@
+Main Header
+===========
+
+:MeetingDate: 2021-05-18
+
+Test a link with macro substitution for {MeetingDate}.
+
+#### link:https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
